@@ -22,7 +22,7 @@ class OrderController extends Controller
 
         if (! $size || ! $product->canBeOrdered()) {
             return redirect(route('home').'#produk')
-                ->with('error', 'Pesanan belum bisa diproses, pastikan produk masih tersedia');
+                ->with('error', 'Pesanan tidak dapat diproses, pastikan produk masih tersedia');
         }
 
         $message = "Halo kak, saya mau pesan:\n"
