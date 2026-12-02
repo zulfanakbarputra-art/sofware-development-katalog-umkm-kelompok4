@@ -12,7 +12,7 @@
                 <div class="ratio ratio-16x9 d-sm-none"></div>
                 @if ($product->photo)
                     <img class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover"
-                         src="{{ asset('storage/'.$product->photo) }}" alt="{{ $product->name }}" loading="lazy">
+                         src="{{ $product->photoUrl() }}" alt="{{ $product->name }}" loading="lazy">
                 @else
                     <span class="position-absolute top-50 start-50 translate-middle small text-body-secondary">Foto produk</span>
                 @endif
