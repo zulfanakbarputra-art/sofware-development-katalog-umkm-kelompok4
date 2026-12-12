@@ -16,7 +16,10 @@
 
 <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top border-bottom border-light border-opacity-10">
     <div class="container">
-        <a class="navbar-brand fw-bold" href="#beranda">Indo Jamur <span class="text-warning">Crispy</span></a>
+        {{-- <a class="navbar-brand fw-bold" href="#beranda">Indo Jamur <span class="text-warning">Crispy</span></a> --}}
+        <a class="navbar-brand py-0" href="#beranda">
+            <img src="{{ asset('images/logo-indo-jamur-crispy.svg') }}" alt="Indo Jamur Crispy" class="navbar-logo">
+        </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu"
                 aria-expanded="false" aria-label="Buka menu">
             <span class="navbar-toggler-icon"></span>
@@ -38,9 +41,9 @@
 </main>
 
 <footer class="bg-dark text-white py-4">
-    <div class="container d-flex justify-content-center justify-content-sm-between align-items-center gap-2">
-        <span class="font-heading fw-bold fs-6 d-none d-sm-inline">Indo Jamur <span class="text-warning">Crispy</span></span>
-        <small class="opacity-75">&copy; {{ date('Y') }} {{ config('app.name') }}</small>
+    <div class="container d-flex justify-content-center align-items-center">
+        {{-- <span class="font-heading fw-bold fs-6 d-none d-sm-inline">Indo Jamur <span class="text-warning">Crispy</span></span> --}}
+        <small class="opacity-75">&copy; {{ date('Y') }} {{ config('app.name') }}. All rights reserved.</small>
     </div>
 </footer>
 

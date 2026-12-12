@@ -133,11 +133,11 @@
                         </div>
                     </div>
 
-                    {{-- Peta: di HP berbentuk 16:9, di laptop setinggi kartu --}}
+                    {{-- Map: di HP berbentuk 16:9, di laptop setinggi kartu --}}
                     <div class="col-lg-7 position-relative">
                         <div class="ratio ratio-16x9 d-lg-none"></div>
                         <iframe class="position-absolute top-0 start-0 w-100 h-100 border-0"
-                                src="{{ $setting->map_embed_url }}" title="Peta lokasi {{ config('app.name') }}"
+                                src="{{ $setting->map_embed_url }}" title="Map Lokasi {{ config('app.name') }}"
                                 loading="lazy" allowfullscreen></iframe>
                     </div>
                 </div>
