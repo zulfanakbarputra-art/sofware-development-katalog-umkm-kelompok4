@@ -23,27 +23,27 @@ class CatalogSeeder extends Seeder
         ]);
 
         $sizes = [
-            ['200 gr', 'eceran', 20000],
-            ['250 gr', 'eceran', 25000],
+            ['200 gr', 'eceran', 25000],
+            ['250 gr', 'eceran', 27500],
             ['500 gr', 'eceran', 50000],
-            ['1 kg', 'kiloan', 90000],
+            ['1 kg', 'kiloan', 100000],
         ];
 
         $products = [
             [
-                'Jamur Crispy', 'tersedia', 'jamur-crispy.webp',
+                'Jamur Crispy', 'tersedia', 'jamur-crispy.jpg',
                 'Jamur tiram segar dibalut tepung bumbu, digoreng sampai renyah. Gurih dan pas untuk teman santai.',
             ],
             [
-                'Jamur Kuping Crispy', 'tersedia', 'jamur-kuping-crispy.webp',
+                'Jamur Kuping Crispy', 'tersedia', 'jamur-kuping-crispy.jpg',
                 'Jamur kuping dengan tekstur kriuk di luar dan sedikit kenyal di dalam. Bumbunya meresap sampai gigitan terakhir.',
             ],
             [
-                'Usus Crispy', 'habis', 'usus-crispy.webp',
+                'Usus Crispy', 'habis', 'usus-crispy.jpg',
                 'Usus ayam yang dibersihkan dengan teliti, dibumbui, lalu digoreng kering. Renyah dan bikin nagih.',
             ],
             [
-                'Pare Crispy', 'tersedia', 'pare-crispy.webp',
+                'Pare Crispy', 'tersedia', 'pare-crispy.jpg',
                 'Irisan pare tipis yang digoreng renyah dengan rasa pahit yang lembut. Varian sayur yang beda dari biasanya.',
             ],
         ];
