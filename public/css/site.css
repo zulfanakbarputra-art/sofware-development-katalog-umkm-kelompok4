@@ -79,10 +79,16 @@ h3,
 
 /* NAVBAR */
 .navbar {
+    min-height: var(--navbar-height);
     --bs-navbar-padding-y: 0.65rem;
     --bs-navbar-nav-link-padding-x: 0;
     --bs-navbar-color: rgba(255, 255, 255, 0.8);
     --bs-navbar-hover-color: #fff;
+}
+
+.navbar-logo {
+    height: 2.63rem;
+    width: auto;
 }
 
 /* TOMBOL */
@@ -100,6 +106,9 @@ h3,
     --bs-btn-hover-color: #fff;
     --bs-btn-hover-bg: rgba(255, 255, 255, 0.12);
     --bs-btn-hover-border-color: rgba(255, 255, 255, 0.6);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: rgba(255, 255, 255, 0.12);
+    --bs-btn-active-border-color: rgba(255, 255, 255, 0.6);
 }
 
 /* Tombol pilihan: dipakai untuk pilihan ukuran dan tombol "Produk habis" */
