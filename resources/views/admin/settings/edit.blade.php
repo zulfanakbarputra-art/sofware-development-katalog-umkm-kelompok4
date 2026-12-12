@@ -7,7 +7,7 @@
 
     <div class="row">
         <div class="col-lg-8">
-            <form method="POST" action="{{ route('admin.settings.update') }}">
+            <form class="admin-card p-4" method="POST" action="{{ route('admin.settings.update') }}">
                 @csrf
                 @method('PUT')
 
@@ -44,8 +44,10 @@
                     <div class="form-text">Di Google Maps: Bagikan > Sematkan peta > Salin HTML, lalu tempel di sini</div>
                 </div>
 
-                <button class="btn btn-dark" type="submit">Simpan</button>
-                <a class="btn btn-outline-dark" href="{{ route('admin.settings.edit') }}">Batal</a>
+                <div class="d-flex gap-2 mt-4">
+                    <button class="btn btn-dark px-4" type="submit">Simpan</button>
+                    <a class="btn btn-outline-dark" href="{{ route('admin.settings.edit') }}">Batal</a>
+                </div>
             </form>
         </div>
     </div>

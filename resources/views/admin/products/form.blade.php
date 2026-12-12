@@ -13,6 +13,7 @@
 
         <div class="row g-4">
             <div class="col-lg-7">
+              <div class="admin-card p-4">
                 <div class="mb-3">
                     <label class="form-label" for="name">Nama Produk</label>
                     <input id="name" class="form-control @error('name') is-invalid @enderror" type="text" name="name" value="{{ old('name', $product->name) }}" required>
@@ -40,11 +41,13 @@
                         <label class="form-check-label" for="status-habis">Habis</label>
                     </div>
                 </div>
+              </div>
             </div>
 
             <div class="col-lg-5">
+              <div class="admin-card p-4">
                 <label class="form-label" for="photo">Foto Produk</label>
-                <div class="ratio ratio-16x9 bg-light border mb-2">
+                <div class="photo-box ratio ratio-16x9 mb-2">
                     <div class="d-flex align-items-center justify-content-center text-muted">Belum ada foto</div>
                     <img id="photo-preview" class="object-fit-cover" src="{{ $product->photoUrl() }}" alt="Pratinjau foto" @if (! $product->photoUrl()) hidden @endif>
                 </div>
@@ -52,17 +55,18 @@
                 @error('photo')
                     <div class="invalid-feedback">{{ $message }}</div>
                 @enderror
+              </div>
             </div>
         </div>
 
-        <h2 class="h5 mt-4">Ukuran dan Harga</h2>
+        <h2 class="h5 mt-4 mb-3">Ukuran dan Harga</h2>
 
         @error('sizes')
             <div class="text-danger mb-2">{{ $message }}</div>
         @enderror
 
-        <div class="table-responsive">
-            <table class="table align-middle">
+        <div class="admin-card table-responsive">
+            <table class="table align-middle mb-0">
                 <thead>
                     <tr>
                         <th>Ukuran</th>
@@ -101,10 +105,10 @@
             </table>
         </div>
 
-        <button id="add-size" class="btn btn-outline-dark btn-sm mb-4" type="button">+ Tambah Ukuran</button>
+        <button id="add-size" class="btn btn-outline-dark btn-sm mt-3 mb-4" type="button">+ Tambah Ukuran</button>
 
-        <div>
-            <button class="btn btn-dark" type="submit">Simpan</button>
+        <div class="d-flex gap-2">
+            <button class="btn btn-dark px-4" type="submit">Simpan</button>
             <a class="btn btn-outline-dark" href="{{ route('admin.products.index') }}">Batal</a>
         </div>
     </form>

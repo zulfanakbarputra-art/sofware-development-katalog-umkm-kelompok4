@@ -6,6 +6,11 @@
     <div class="container py-5">
         <div class="row justify-content-center">
             <div class="col-md-5 col-lg-4">
+                <div class="admin-card login-card overflow-hidden">
+                <div class="bg-dark text-center py-4">
+                    <img src="{{ asset('images/logo-indo-jamur-crispy.svg') }}" alt="{{ config('app.name') }}" class="admin-logo">
+                </div>
+                <div class="p-4">
                 <h1 class="h4 mb-4">Masuk Admin</h1>
 
                 <form method="POST" action="{{ route('admin.login.store') }}">
@@ -29,6 +34,8 @@
 
                     <button class="btn btn-dark w-100" type="submit">Masuk</button>
                 </form>
+                </div>
+                </div>
             </div>
         </div>
     </div>
