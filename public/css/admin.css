@@ -1,0 +1,191 @@
+/* VARIABEL (sama dengan halaman pelanggan) */
+body.admin {
+    --bs-body-font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --bs-body-font-size: 0.9375rem;
+    --bs-body-line-height: 1.65;
+
+    --bs-dark-rgb: 31, 59, 44;
+    --bs-warning-rgb: 241, 174, 61;
+    --bs-body-bg: #f5f4ef;
+    --bs-body-bg-rgb: 245, 244, 239;
+    --bs-secondary-bg: #e2e7df;
+    --bs-tertiary-bg: #eff2ee;
+    --bs-tertiary-bg-rgb: 239, 242, 238;
+    --bs-body-color: #1c2620;
+    --bs-body-color-rgb: 28, 38, 32;
+    --bs-secondary-color: rgba(28, 38, 32, 0.72);
+    --bs-border-color: #dde2d9;
+}
+
+@media (min-width: 1400px) {
+    html { font-size: 106.25%; }
+}
+
+/* HURUF */
+.admin h1, .admin h2, .admin h3, .admin h4, .admin h5,
+.admin .h4, .admin .h5 {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    letter-spacing: -0.02em;
+}
+
+/* SIDEBAR: polos seperti navbar beranda */
+.admin .admin-sidebar {
+    background: rgb(var(--bs-dark-rgb));
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+@media (min-width: 768px) {
+    .admin .admin-sidebar {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow-y: auto;
+        align-self: flex-start;
+    }
+}
+
+.admin .admin-logo {
+    height: 2.63rem;
+    width: auto;
+}
+
+.admin .admin-brand {
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.admin .nav-pills .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+}
+
+.admin .nav-pills .nav-link:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.admin .nav-pills .nav-link.active {
+    background: rgb(var(--bs-warning-rgb));
+    color: #000;
+    font-weight: 600;
+}
+
+/* CARD: sama dengan kartu produk di beranda (rounded-4, tanpa border, shadow-sm) */
+.admin .admin-card {
+    background: #fff;
+    border: 0;
+    border-radius: var(--bs-border-radius-xl);
+    box-shadow: var(--bs-box-shadow-sm);
+}
+
+.admin .admin-card.table-responsive {
+    padding: 0.5rem 1rem;
+}
+
+/* TOMBOL: utama kuning seperti "Pesan via WhatsApp" */
+.admin .btn-dark {
+    --bs-btn-color: #000;
+    --bs-btn-bg: rgb(var(--bs-warning-rgb));
+    --bs-btn-border-color: rgb(var(--bs-warning-rgb));
+    --bs-btn-hover-color: #000;
+    --bs-btn-hover-bg: #d99d37;
+    --bs-btn-hover-border-color: #d99d37;
+    --bs-btn-active-color: #000;
+    --bs-btn-active-bg: #d99d37;
+    --bs-btn-active-border-color: #d99d37;
+    font-weight: 600;
+}
+
+.admin .btn-outline-dark {
+    --bs-btn-color: rgb(var(--bs-dark-rgb));
+    --bs-btn-border-color: rgb(var(--bs-dark-rgb));
+    --bs-btn-hover-bg: rgb(var(--bs-dark-rgb));
+    --bs-btn-hover-border-color: rgb(var(--bs-dark-rgb));
+    --bs-btn-active-bg: rgb(var(--bs-dark-rgb));
+    --bs-btn-active-border-color: rgb(var(--bs-dark-rgb));
+    font-weight: 600;
+}
+
+.admin .admin-sidebar .btn-outline-dark {
+    --bs-btn-color: #fff;
+    --bs-btn-border-color: rgba(255, 255, 255, 0.35);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: rgba(255, 255, 255, 0.12);
+    --bs-btn-hover-border-color: rgba(255, 255, 255, 0.6);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: rgba(255, 255, 255, 0.12);
+    --bs-btn-active-border-color: rgba(255, 255, 255, 0.6);
+}
+
+.admin .btn-outline-danger { font-weight: 600; }
+
+/* TABEL */
+.admin .table {
+    --bs-table-bg: transparent;
+}
+
+.admin .table thead th {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--bs-secondary-color);
+    border-bottom-width: 2px;
+    padding: 0.85rem 0.75rem;
+}
+
+.admin .table tbody td {
+    padding: 0.8rem 0.75rem;
+}
+
+.admin .table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.admin .product-thumb {
+    border-radius: var(--bs-border-radius-lg);
+    object-fit: cover;
+}
+
+/* BADGE STATUS */
+.admin .status-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 50rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.admin .status-badge.is-ok { background: #e2ece5; color: #1f6b3d; }
+.admin .status-badge.is-out { background: #fbe7e5; color: #b4332a; }
+
+/* FORM */
+.admin .form-label { font-weight: 600; }
+
+.admin .form-control:focus,
+.admin .form-select:focus {
+    border-color: rgb(var(--bs-dark-rgb));
+    box-shadow: 0 0 0 0.25rem rgba(var(--bs-dark-rgb), 0.15);
+}
+
+.admin .form-check-input:checked {
+    background-color: rgb(var(--bs-dark-rgb));
+    border-color: rgb(var(--bs-dark-rgb));
+}
+
+.admin .photo-box {
+    background: var(--bs-tertiary-bg);
+    border: 1px dashed #c3cbbd;
+    border-radius: var(--bs-border-radius-lg);
+    overflow: hidden;
+}
+
+/* ALERT */
+.admin .alert-success {
+    border: 0;
+    border-left: 4px solid #2e8b57;
+}
+
+/* LOGIN */
+.admin .login-card {
+    box-shadow: var(--bs-box-shadow);
+}
