@@ -15,7 +15,7 @@ Pastikan PHP 8.3, Composer, dan MySQL 8.4 sudah terpasang, lalu MySQL dijalankan
 1. `composer install`
 2. `copy .env.example .env`, lalu `php artisan key:generate`
 3. Buat database `indo_jamur_crispy`
-4. `php artisan migrate --seed` (mengisi data contoh, bukan data asli)
+4. `php artisan migrate:fresh --seed` (mengisi data contoh, bukan data asli)
 5. `php artisan storage:link`
 6. `php artisan serve`
 
